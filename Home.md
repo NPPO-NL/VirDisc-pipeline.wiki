@@ -6,7 +6,7 @@
 
 
 
-1. [VirDisc introduction](introduction)
-2. [Analysis environment](environment)
-3. [Installation guide](installation)
-4. [Module description](description)
+1. [VirDisc introduction](Introduction)
+2. [Analysis environment](Analysis environment)
+3. [Installation guide](Installation guide)
+4. [Module description](Module description)
