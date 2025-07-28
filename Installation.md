@@ -1,4 +1,4 @@
-# 🔧 Installation Guide for VirDisc Pipeline
+# 🔧 Installation Guide for VirDisc
 
 To use the **VirDisc** pipeline, several tools and dependencies must be installed. The pipeline is built as a **CLC workflow** containing both **internal and external CLC applications (CEAs)**. Therefore, the following are required:
 
