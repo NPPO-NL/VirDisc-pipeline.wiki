@@ -31,7 +31,7 @@ To mitigate issues caused by high coverage (which may fragment assemblies), the 
 
 ---
 
-## 🔹 First line and process control
+## 🔹 First line & process control
 
 The pipeline also includes a control analysis using the trimmed reads for:
 
