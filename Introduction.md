@@ -1,4 +1,4 @@
-# VirDisc introduction
+
 
 **VirDisc** is a bioinformatics pipeline designed for the discovery of de novo assembled viral and viroid putative sequences for use within **CLC Genomics**, a data analysis software developed by Qiagen.
 
