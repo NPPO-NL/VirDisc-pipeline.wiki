@@ -6,7 +6,7 @@
 
 
 
-1. [VirDisc introduction](1.Introduction)
-2. [Analysis environment](2.Environment)
-3. [Installation guide](3.Installation)
-4. [Module description](4.Description)
+1. [VirDisc introduction](https://github.com/NPPO-NL/VirDisc-pipeline/wiki/1.-Introduction)
+2. [Analysis environment](https://github.com/NPPO-NL/VirDisc-pipeline/wiki/2.-Environment)
+3. [Installation guide](https://github.com/NPPO-NL/VirDisc-pipeline/wiki/3.-Installation)
+4. [Module description](https://github.com/NPPO-NL/VirDisc-pipeline/wiki/4.-Description)
